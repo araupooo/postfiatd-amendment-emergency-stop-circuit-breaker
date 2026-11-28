@@ -1,0 +1,400 @@
+{
+  "binary": "/home/hatch/workspace/postfiatd-pin-0085a1f/build/postfiatd",
+  "binary_sha256": "912ed6e460f67b0a1793a58d85acc996f97dfe64389ee0dcc6302083c5edf727",
+  "command": "d2-run2",
+  "outcome": {
+    "all_rpc_refused": true,
+    "frozen_hash": "0E4CA96702D53ED920FE2AE4158023E98E0771F5A8C6331238159CD5BFB9AC7B",
+    "frozen_seq": 4
+  },
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "steps": [
+    {
+      "data": {
+        "fresh": true,
+        "nodes": [
+          {
+            "peer": 51335,
+            "pubkey": "n94Lih7xQH2R5SfTs7hGYA2baADJkE4HMkQKRaoqtJE19cCtKkAf",
+            "rpc": 5105
+          },
+          {
+            "peer": 51336,
+            "pubkey": "n9MQizarES8eKEktuVSBLBZKF5e84jAxR6JsJkubUSWjP1TKetDV",
+            "rpc": 5106
+          },
+          {
+            "peer": 51337,
+            "pubkey": "n9My9akWYhADBQUNv9rqB2jodt2cosMBz1HYZgfqGLr6hYH2Vu5h",
+            "rpc": 5107
+          }
+        ]
+      },
+      "name": "topology_b_started",
+      "t": 4.8
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 0,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 0,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 0,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 4.8
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 9.8
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 14.8
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 19.8
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 24.8
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 29.8
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 34.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 39.9
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "0E4CA96702D53ED920FE2AE4158023E98E0771F5A8C6331238159CD5BFB9AC7B",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 4
+          },
+          {
+            "hash": "0E4CA96702D53ED920FE2AE4158023E98E0771F5A8C6331238159CD5BFB9AC7B",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 4
+          },
+          {
+            "hash": "0E4CA96702D53ED920FE2AE4158023E98E0771F5A8C6331238159CD5BFB9AC7B",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 4
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 44.9
+    },
+    {
+      "data": {
+        "states": [
+          {
+            "hash": "0E4CA96702D53ED920FE2AE4158023E98E0771F5A8C6331238159CD5BFB9AC7B",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 4
+          },
+          {
+            "hash": "0E4CA96702D53ED920FE2AE4158023E98E0771F5A8C6331238159CD5BFB9AC7B",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 4
+          },
+          {
+            "hash": "0E4CA96702D53ED920FE2AE4158023E98E0771F5A8C6331238159CD5BFB9AC7B",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 4
+          }
+        ]
+      },
+      "name": "pre_halt_agreement",
+      "t": 44.9
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5105
+      },
+      "name": "stop_issued",
+      "t": 44.9
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5105
+      },
+      "name": "node_exited",
+      "t": 45.8
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5106
+      },
+      "name": "stop_issued",
+      "t": 55.8
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5106
+      },
+      "name": "node_exited",
+      "t": 56.9
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5107
+      },
+      "name": "stop_issued",
+      "t": 66.9
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5107
+      },
+      "name": "node_exited",
+      "t": 67.8
+    },
+    {
+      "data": {
+        "attempts": [
+          {
+            "reply": {
+              "detail": "<urlopen error [Errno 111] Connection refused>",
+              "error": "URLError"
+            },
+            "rpc": 5105
+          },
+          {
+            "reply": {
+              "detail": "<urlopen error [Errno 111] Connection refused>",
+              "error": "URLError"
+            },
+            "rpc": 5106
+          },
+          {
+            "reply": {
+              "detail": "<urlopen error [Errno 111] Connection refused>",
+              "error": "URLError"
+            },
+            "rpc": 5107
+          }
+        ]
+      },
+      "name": "post_halt_rpc_refused",
+      "t": 137.8
+    }
+  ],
+  "subject": "PF_ValidatorVoteTracking",
+  "wall_seconds": 137.8
+}

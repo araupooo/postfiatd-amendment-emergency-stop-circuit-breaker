@@ -1,0 +1,963 @@
+{
+  "binary": "/home/hatch/workspace/postfiatd-pin-0085a1f/build/postfiatd",
+  "binary_sha256": "912ed6e460f67b0a1793a58d85acc996f97dfe64389ee0dcc6302083c5edf727",
+  "command": "d3-run1",
+  "outcome": {
+    "first_new_hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+    "first_new_seq": 21,
+    "frozen_hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+    "frozen_seq": 5,
+    "seconds_to_first_new": 85.1,
+    "three_way_agree": true
+  },
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "steps": [
+    {
+      "data": {
+        "fresh": true,
+        "nodes": [
+          {
+            "peer": 51335,
+            "pubkey": "n94Lih7xQH2R5SfTs7hGYA2baADJkE4HMkQKRaoqtJE19cCtKkAf",
+            "rpc": 5105
+          },
+          {
+            "peer": 51336,
+            "pubkey": "n9MQizarES8eKEktuVSBLBZKF5e84jAxR6JsJkubUSWjP1TKetDV",
+            "rpc": 5106
+          },
+          {
+            "peer": 51337,
+            "pubkey": "n9My9akWYhADBQUNv9rqB2jodt2cosMBz1HYZgfqGLr6hYH2Vu5h",
+            "rpc": 5107
+          }
+        ]
+      },
+      "name": "topology_b_started",
+      "t": 7.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 7.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 12.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 17.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 22.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 27.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 32.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 37.9
+    },
+    {
+      "data": {
+        "agree": false,
+        "states": [
+          {
+            "hash": null,
+            "peers": 2,
+            "rpc": 5105,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5106,
+            "seq": null
+          },
+          {
+            "hash": null,
+            "peers": 1,
+            "rpc": 5107,
+            "seq": null
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 42.9
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 47.9
+    },
+    {
+      "data": {
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "pre_halt_agreement",
+      "t": 47.9
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5105
+      },
+      "name": "stop_issued",
+      "t": 48.0
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5105
+      },
+      "name": "node_exited",
+      "t": 49.2
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5106
+      },
+      "name": "stop_issued",
+      "t": 59.2
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5106
+      },
+      "name": "node_exited",
+      "t": 60.2
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5107
+      },
+      "name": "stop_issued",
+      "t": 70.2
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5107
+      },
+      "name": "node_exited",
+      "t": 71.2
+    },
+    {
+      "data": {
+        "rpc": 5105,
+        "same_as_frozen": true,
+        "validated_hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+        "validated_seq": 5
+      },
+      "name": "node_restarted",
+      "t": 83.2
+    },
+    {
+      "data": {
+        "rpc": 5106,
+        "same_as_frozen": true,
+        "validated_hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+        "validated_seq": 5
+      },
+      "name": "node_restarted",
+      "t": 85.2
+    },
+    {
+      "data": {
+        "rpc": 5107,
+        "same_as_frozen": true,
+        "validated_hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+        "validated_seq": 5
+      },
+      "name": "node_restarted",
+      "t": 87.2
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 87.2
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 92.2
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 97.2
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 102.2
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 107.2
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 112.3
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 117.3
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 122.3
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 127.3
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 132.3
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 137.3
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 0,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 142.3
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 147.4
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 5
+          },
+          {
+            "hash": "6F8458889FC5902522FE6648907289A74ED740F506E49FCDBF4B5C6787DC96EA",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 5
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 152.4
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 21
+          },
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 21
+          },
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 21
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 157.4
+    },
+    {
+      "data": {
+        "ledger": {
+          "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+          "peers": 2,
+          "rpc": 5105,
+          "seq": 21
+        },
+        "seconds_from_first_restart": 76.2
+      },
+      "name": "first_new_validated_ledger",
+      "t": 157.4
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 21
+          },
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 21
+          },
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 21
+          }
+        ]
+      },
+      "name": "validated_agreement",
+      "t": 157.4
+    },
+    {
+      "data": {
+        "agree": true,
+        "states": [
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 2,
+            "rpc": 5105,
+            "seq": 21
+          },
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 1,
+            "rpc": 5106,
+            "seq": 21
+          },
+          {
+            "hash": "2159623E54745BC32084BF3A0242EB57FA813DAF8682171D00544AB9AF3F6DFC",
+            "peers": 1,
+            "rpc": 5107,
+            "seq": 21
+          }
+        ]
+      },
+      "name": "three_way_agreement",
+      "t": 157.4
+    },
+    {
+      "data": {
+        "rpc": 5105,
+        "subject_enabled": false
+      },
+      "name": "enabled_set_node",
+      "t": 157.5
+    },
+    {
+      "data": {
+        "rpc": 5106,
+        "subject_enabled": false
+      },
+      "name": "enabled_set_node",
+      "t": 157.5
+    },
+    {
+      "data": {
+        "rpc": 5107,
+        "subject_enabled": false
+      },
+      "name": "enabled_set_node",
+      "t": 157.5
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5105
+      },
+      "name": "stop_issued",
+      "t": 157.5
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5105
+      },
+      "name": "node_exited",
+      "t": 158.5
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5106
+      },
+      "name": "stop_issued",
+      "t": 160.5
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5106
+      },
+      "name": "node_exited",
+      "t": 161.2
+    },
+    {
+      "data": {
+        "reply": {
+          "result": {
+            "message": "postfiat server stopping",
+            "status": "success"
+          }
+        },
+        "rpc": 5107
+      },
+      "name": "stop_issued",
+      "t": 163.2
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "rpc": 5107
+      },
+      "name": "node_exited",
+      "t": 164.3
+    }
+  ],
+  "subject": "PF_ValidatorVoteTracking",
+  "wall_seconds": 166.3
+}

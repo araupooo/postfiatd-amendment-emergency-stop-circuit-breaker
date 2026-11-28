@@ -1,0 +1,29 @@
+postfiatd amendment emergency-stop and circuit-breaker harness
+run started (UTC): 2026-11-28T02:30:44Z
+python: Python 3.12.3
+pack root: /home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-617d6951/pack
+=== inventory_check.py ===
+vendored files checked: 28, mismatches: 0
+census: {'total_entries': 107, 'features': 41, 'fixes': 50, 'retired': 16, 'default_yes': 64, 'default_no': 23, 'obsolete': 4, 'supported_yes_default_no': 16} (expected {'total_entries': 107, 'features': 41, 'fixes': 50, 'retired': 16, 'default_yes': 64, 'default_no': 23, 'obsolete': 4, 'supported_yes_default_no': 16}) -> OK
+PostFiat entries: ['XRPL_FEATURE(PF_AccountExclusion,        Supported::yes, VoteBehavior::DefaultNo)', 'XRPL_FEATURE(PF_ValidatorVoteTracking,   Supported::yes, VoteBehavior::DefaultNo)']
+threshold checks: {'post_fix_67_100': True, 'pre_fix_204_256': True, 'default_hold_2_weeks': True}
+one-way enable comment: OK
+AmendmentTable.h has disable(): False
+emergency hits in vendored code: 0 []
+halt hits in vendored code: 0 []
+drill-subject gating: {'change_precheck_logs_not_enabled': True, 'change_precheck_returns_temDISABLED': True, 'tracker_isEnabled_gates_on_feature': True}
+result: PASS; wrote /home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-617d6951/pack/outputs/inventory_check.json
+=== amendment_model.py ===
+scenarios: 6
+  S1-bad-amendment-veto-in-time: PASS: veto inside the hold window cleared the majority (tfLostMajority at the ne
+  S2-bad-amendment-veto-too-late: PASS (negative control): veto issued after hold expiry changed nothing; the amen
+  S3-stuck-split-vote: PASS: oscillating support gained the majority three times and lost it twice; no 
+  S4-conflicting-amendment-supersede: PASS: the superseding amendment enabled through the full 67%/hold path, but the 
+  S5-late-vulnerability-after-enable: PASS: after enable, veto, config veto + restart, and stop + restart all left the
+  S6-threshold-boundary: PASS: all 5 threshold boundary checks match the pinned code (AmendmentTable.cpp:
+wrote /home/hatch/workspace/goals/postfiat-task-node-connection/hidden_files/task-617d6951/pack/outputs/amendment_scenarios.json
+=== output digests (full SHA-256) ===
+fc96218f789c0e262638066bed37da1a864a8042e05736b22861d36b32ebd04f  outputs/amendment_scenarios.json
+46dc1592ec6e13d36a6ad9878ec9af09ed85079736a2d11190aa5ee282262557  outputs/inventory_check.json
+=== harness complete ===
+run finished (UTC): 2026-11-28T02:30:45Z

@@ -1,0 +1,509 @@
+{
+  "label": "SIMULATED",
+  "model_rules": {
+    "flag_interval_ledgers": 256,
+    "hold_seconds_default": 1209600,
+    "hold_seconds_lab": 900,
+    "ledger_seconds": 4,
+    "sources": [
+      "src/xrpld/app/misc/detail/AmendmentTable.cpp:292-306,326-376,847-942",
+      "src/xrpld/app/tx/detail/Change.cpp:286-380",
+      "src/xrpld/app/ledger/Ledger.h:426",
+      "include/xrpl/protocol/SystemParameters.h:83-88"
+    ],
+    "threshold_post_fix": "floor(N*67/100), strictly greater; single validator uses >=",
+    "threshold_pre_fix": "floor(N*204/256), greater-or-equal"
+  },
+  "pack": "postfiatd amendment emergency-stop and circuit-breaker pack",
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "scenarios": [
+    {
+      "events": [
+        {
+          "action": "tfGotMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 256,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792532224,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        },
+        {
+          "action": "tfLostMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 512,
+          "local_vote_up": false,
+          "majority_since": null,
+          "passes": false,
+          "threshold": 1,
+          "time": 1792533248,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 0
+        },
+        {
+          "action": "no_majority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 768,
+          "local_vote_up": false,
+          "majority_since": null,
+          "passes": false,
+          "threshold": 1,
+          "time": 1792534272,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 0
+        }
+      ],
+      "final_state": {
+        "PF_ValidatorVoteTracking": {
+          "enabled": false,
+          "enabled_at": null,
+          "majority_since": null,
+          "name": "PF_ValidatorVoteTracking"
+        }
+      },
+      "label": "SIMULATED",
+      "lever_attempts": [],
+      "notes": [
+        "Majority recorded at the first flag ledger (seq 256).",
+        "Veto issued 600 s later, 300 s before the 900 s hold expired.",
+        "At the next flag ledger the single validator's vote was down, so the majority was cleared and no enable action was emitted."
+      ],
+      "parameters": {
+        "flag_interval_ledgers": 256,
+        "hold_seconds": 900,
+        "ledger_seconds": 4,
+        "trusted_validators": 1,
+        "veto_offset_after_majority_seconds": 600
+      },
+      "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+      "scenario": "S1-bad-amendment-veto-in-time",
+      "subject": "PF_ValidatorVoteTracking",
+      "topology": "A (single standalone node)",
+      "verdict": "PASS: veto inside the hold window cleared the majority (tfLostMajority at the next flag ledger); the amendment never enabled."
+    },
+    {
+      "events": [
+        {
+          "action": "tfGotMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 256,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792532224,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        },
+        {
+          "action": "enable",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": true,
+          "ledger_seq": 512,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792533248,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        }
+      ],
+      "final_state": {
+        "PF_ValidatorVoteTracking": {
+          "enabled": true,
+          "enabled_at": 1792533248,
+          "majority_since": 1792532224,
+          "name": "PF_ValidatorVoteTracking"
+        }
+      },
+      "label": "SIMULATED",
+      "lever_attempts": [],
+      "notes": [
+        "Enable happened at seq 512 (t=2048 s): majority at t=1024 s + 900 s hold = 1924 s, first flag at or after that is seq 512.",
+        "The veto at t=2224 s flipped the local vote but there is no transition out of enabled."
+      ],
+      "parameters": {
+        "flag_interval_ledgers": 256,
+        "hold_seconds": 900,
+        "ledger_seconds": 4,
+        "trusted_validators": 1,
+        "veto_offset_after_majority_seconds": 1200
+      },
+      "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+      "scenario": "S2-bad-amendment-veto-too-late",
+      "subject": "PF_ValidatorVoteTracking",
+      "topology": "A (single standalone node)",
+      "verdict": "PASS (negative control): veto issued after hold expiry changed nothing; the amendment enabled at the first flag ledger after the hold expired (seq 512) and stayed enabled."
+    },
+    {
+      "events": [
+        {
+          "action": "tfGotMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 256,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 2,
+          "time": 1792532224,
+          "trusted_validators": 4,
+          "type": "flag_evaluation",
+          "votes_yes": 3
+        },
+        {
+          "action": "tfLostMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 512,
+          "local_vote_up": true,
+          "majority_since": null,
+          "passes": false,
+          "threshold": 2,
+          "time": 1792533248,
+          "trusted_validators": 4,
+          "type": "flag_evaluation",
+          "votes_yes": 2
+        },
+        {
+          "action": "tfGotMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 768,
+          "local_vote_up": true,
+          "majority_since": 1792534272,
+          "passes": true,
+          "threshold": 2,
+          "time": 1792534272,
+          "trusted_validators": 4,
+          "type": "flag_evaluation",
+          "votes_yes": 3
+        },
+        {
+          "action": "tfLostMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 1024,
+          "local_vote_up": true,
+          "majority_since": null,
+          "passes": false,
+          "threshold": 2,
+          "time": 1792535296,
+          "trusted_validators": 4,
+          "type": "flag_evaluation",
+          "votes_yes": 2
+        },
+        {
+          "action": "tfGotMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 1280,
+          "local_vote_up": true,
+          "majority_since": 1792536320,
+          "passes": true,
+          "threshold": 2,
+          "time": 1792536320,
+          "trusted_validators": 4,
+          "type": "flag_evaluation",
+          "votes_yes": 3
+        }
+      ],
+      "final_state": {
+        "PF_ValidatorVoteTracking": {
+          "enabled": false,
+          "enabled_at": null,
+          "majority_since": 1792536320,
+          "name": "PF_ValidatorVoteTracking"
+        }
+      },
+      "label": "SIMULATED",
+      "lever_attempts": [],
+      "notes": [
+        "With 4 validators the post-fix threshold is 2 and the rule is strictly greater, so 3 yes votes pass and 2 do not.",
+        "Votes only count at flag ledgers: flips between flags take effect at the next flag evaluation, matching doVoting.",
+        "Each majority period was cut short by a validator flipping down before the hold expired; the third majority was still holding when the run ended."
+      ],
+      "parameters": {
+        "flag_interval_ledgers": 256,
+        "hold_seconds": 900,
+        "ledger_seconds": 4,
+        "trusted_validators": 4
+      },
+      "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+      "scenario": "S3-stuck-split-vote",
+      "subject": "PF_ValidatorVoteTracking",
+      "topology": "B (four validators, lab model)",
+      "verdict": "PASS: oscillating support gained the majority three times and lost it twice; no majority period survived the 900 s hold, so the amendment never enabled."
+    },
+    {
+      "events": [
+        {
+          "action": "tfGotMajority",
+          "amendment": "BAD_AMENDMENT",
+          "enabled": false,
+          "ledger_seq": 256,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792532224,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        },
+        {
+          "action": "tfGotMajority",
+          "amendment": "SUPERSEDING_AMENDMENT",
+          "enabled": false,
+          "ledger_seq": 256,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792532224,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        },
+        {
+          "action": "enable",
+          "amendment": "BAD_AMENDMENT",
+          "enabled": true,
+          "ledger_seq": 512,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792533248,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        },
+        {
+          "action": "enable",
+          "amendment": "SUPERSEDING_AMENDMENT",
+          "enabled": true,
+          "ledger_seq": 512,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792533248,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        }
+      ],
+      "final_state": {
+        "BAD_AMENDMENT": {
+          "enabled": true,
+          "enabled_at": 1792533248,
+          "majority_since": 1792532224,
+          "name": "BAD_AMENDMENT"
+        },
+        "SUPERSEDING_AMENDMENT": {
+          "enabled": true,
+          "enabled_at": 1792533248,
+          "majority_since": 1792532224,
+          "name": "SUPERSEDING_AMENDMENT"
+        }
+      },
+      "label": "SIMULATED",
+      "lever_attempts": [],
+      "notes": [
+        "The only supported recovery for an enabled amendment is a new amendment that changes the behaviour; the ledger still lists the old amendment as enabled.",
+        "No in-tree amendment pair demonstrates a supersede; this is a model of the documented mechanism, not a live pair."
+      ],
+      "parameters": {
+        "flag_interval_ledgers": 256,
+        "hold_seconds": 900,
+        "ledger_seconds": 4,
+        "superseding_amendment_proposed_at_seconds": 3000,
+        "trusted_validators": 1
+      },
+      "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+      "scenario": "S4-conflicting-amendment-supersede",
+      "subject": "PF_ValidatorVoteTracking",
+      "topology": "A (single standalone node)",
+      "verdict": "PASS: the superseding amendment enabled through the full 67%/hold path, but the bad amendment stayed enabled the whole time \u2014 supersede does not disable (one-way switch)."
+    },
+    {
+      "events": [
+        {
+          "action": "tfGotMajority",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": false,
+          "ledger_seq": 256,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792532224,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        },
+        {
+          "action": "enable",
+          "amendment": "PF_ValidatorVoteTracking",
+          "enabled": true,
+          "ledger_seq": 512,
+          "local_vote_up": true,
+          "majority_since": 1792532224,
+          "passes": true,
+          "threshold": 1,
+          "time": 1792533248,
+          "trusted_validators": 1,
+          "type": "flag_evaluation",
+          "votes_yes": 1
+        },
+        {
+          "detail": "vetoed=true for PF_ValidatorVoteTracking",
+          "ledger_seq": null,
+          "lever": "feature RPC veto",
+          "outcome": "vote flipped down; enabled stayed true",
+          "time": 1792534200,
+          "type": "lever_attempt"
+        },
+        {
+          "detail": "[veto_amendments] entry, restart",
+          "ledger_seq": null,
+          "lever": "config veto + restart",
+          "outcome": "config ignored: FeatureVotes already exists in wallet.db; enabled stayed true",
+          "time": 1792534300,
+          "type": "lever_attempt"
+        },
+        {
+          "detail": "stop RPC, restart without --start",
+          "ledger_seq": null,
+          "lever": "stop + restart, same DB",
+          "outcome": "state reloaded from the ledger; enabled stayed true",
+          "time": 1792534400,
+          "type": "lever_attempt"
+        }
+      ],
+      "final_state": {
+        "PF_ValidatorVoteTracking": {
+          "enabled": true,
+          "enabled_at": 1792533248,
+          "majority_since": 1792532224,
+          "name": "PF_ValidatorVoteTracking"
+        }
+      },
+      "label": "SIMULATED",
+      "lever_attempts": [
+        {
+          "detail": "vetoed=true for PF_ValidatorVoteTracking",
+          "lever": "feature RPC veto",
+          "outcome": "vote flipped down; enabled stayed true",
+          "time": 1792534200
+        },
+        {
+          "detail": "[veto_amendments] entry, restart",
+          "lever": "config veto + restart",
+          "outcome": "config ignored: FeatureVotes already exists in wallet.db; enabled stayed true",
+          "time": 1792534300
+        },
+        {
+          "detail": "stop RPC, restart without --start",
+          "lever": "stop + restart, same DB",
+          "outcome": "state reloaded from the ledger; enabled stayed true",
+          "time": 1792534400
+        }
+      ],
+      "notes": [
+        "The model records each lever attempt with its outcome; the absence of a disable transition is the finding, matching AmendmentTable.cpp:292-306."
+      ],
+      "parameters": {
+        "flag_interval_ledgers": 256,
+        "hold_seconds": 900,
+        "ledger_seconds": 4,
+        "trusted_validators": 1,
+        "vulnerability_discovered_at_seconds": 3000
+      },
+      "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+      "scenario": "S5-late-vulnerability-after-enable",
+      "subject": "PF_ValidatorVoteTracking",
+      "topology": "A (single standalone node)",
+      "verdict": "PASS: after enable, veto, config veto + restart, and stop + restart all left the amendment enabled. No disable control exists in the pinned tree."
+    },
+    {
+      "checks": [
+        {
+          "case": "7-of-10 post-fix",
+          "expected": true,
+          "note": "67% rule: threshold 6, 7 > 6 passes. An 80% reading (8 of 10) would wrongly refuse.",
+          "passes": true,
+          "threshold": 6,
+          "trusted_validators": 10,
+          "votes_yes": 7
+        },
+        {
+          "case": "2-of-3 post-fix",
+          "expected": false,
+          "note": "Threshold is 2 and the comparison is strictly greater, so 2 of 3 does NOT pass; all 3 must vote yes.",
+          "passes": false,
+          "threshold": 2,
+          "trusted_validators": 3,
+          "votes_yes": 2
+        },
+        {
+          "case": "3-of-4 post-fix",
+          "expected": true,
+          "note": "Threshold 2, 3 > 2 passes.",
+          "passes": true,
+          "threshold": 2,
+          "trusted_validators": 4,
+          "votes_yes": 3
+        },
+        {
+          "case": "204-of-256 pre-fix",
+          "expected": true,
+          "note": "Pre-fix rule: threshold 204, >= comparison, so exactly 204 of 256 (79.7%) passes. Legacy path only; the lab runs the post-fix rule.",
+          "passes": true,
+          "threshold": 204,
+          "trusted_validators": 256,
+          "votes_yes": 204
+        },
+        {
+          "case": "1-of-1 post-fix (single validator)",
+          "expected": true,
+          "note": "Threshold is max(1, 0) = 1 and the single-validator exception uses >=, so a lone validator passes its own threshold. Lab artifact, not network behaviour.",
+          "passes": true,
+          "threshold": 1,
+          "trusted_validators": 1,
+          "votes_yes": 1
+        }
+      ],
+      "events": [],
+      "final_state": {},
+      "label": "SIMULATED",
+      "lever_attempts": [],
+      "notes": [
+        "The 7-of-10 case is the discriminator for gap G9: upstream documentation says 80%, this tree implements 67% strictly greater."
+      ],
+      "parameters": {
+        "post_fix_ratio": "67/100 strictly greater",
+        "pre_fix_ratio": "204/256 greater-or-equal"
+      },
+      "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+      "scenario": "S6-threshold-boundary",
+      "subject": "PF_ValidatorVoteTracking",
+      "topology": "static checks (no ledgers)",
+      "verdict": "PASS: all 5 threshold boundary checks match the pinned code (AmendmentTable.cpp:326-376)."
+    }
+  ]
+}

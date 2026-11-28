@@ -1,0 +1,246 @@
+{
+  "amendment_table_has_disable": false,
+  "census": {
+    "default_no": 23,
+    "default_yes": 64,
+    "features": 41,
+    "fixes": 50,
+    "obsolete": 4,
+    "retired": 16,
+    "supported_yes_default_no": 16,
+    "total_entries": 107
+  },
+  "census_expected": {
+    "default_no": 23,
+    "default_yes": 64,
+    "features": 41,
+    "fixes": 50,
+    "obsolete": 4,
+    "retired": 16,
+    "supported_yes_default_no": 16,
+    "total_entries": 107
+  },
+  "census_match": true,
+  "drill_subject_gating": {
+    "change_precheck_logs_not_enabled": true,
+    "change_precheck_returns_temDISABLED": true,
+    "tracker_isEnabled_gates_on_feature": true
+  },
+  "emergency_hits_in_code": [],
+  "failures": [],
+  "halt_hits_in_code": [],
+  "label": "MEASURED",
+  "one_way_enable_comment": true,
+  "pack": "postfiatd amendment emergency-stop and circuit-breaker pack",
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "postfiat_entries": [
+    "XRPL_FEATURE(PF_AccountExclusion,        Supported::yes, VoteBehavior::DefaultNo)",
+    "XRPL_FEATURE(PF_ValidatorVoteTracking,   Supported::yes, VoteBehavior::DefaultNo)"
+  ],
+  "result": "PASS",
+  "threshold_checks": {
+    "default_hold_2_weeks": true,
+    "post_fix_67_100": true,
+    "pre_fix_204_256": true
+  },
+  "vendored_file_count": 28,
+  "vendored_files": [
+    {
+      "blob_sha1": "b13e40c3aed1ec8dbd9ec68a464caa5f512f113f",
+      "manifest_match": true,
+      "path": "src/xrpld/app/misc/detail/AmendmentTable.cpp",
+      "sha256": "17442288c19bbf1cf0da1a85e596e3add6218757ec91a22f353cd03e2edbaf33",
+      "size": 34890
+    },
+    {
+      "blob_sha1": "deb0386236cd5ed0ee210d8aeae50f582cd7b586",
+      "manifest_match": true,
+      "path": "src/xrpld/app/misc/AmendmentTable.h",
+      "sha256": "d894f30165ac115c5e3f5855ca9901ca01c8869fcf173ea455e7af9c0cd76260",
+      "size": 6822
+    },
+    {
+      "blob_sha1": "eeeee1c185729232c5c5199c349465eb9f5f28ed",
+      "manifest_match": true,
+      "path": "src/libxrpl/protocol/Feature.cpp",
+      "sha256": "01adccf826614b489c1db5b091623c44f4981b4f94a6d404c108522d4bf54b7c",
+      "size": 14194
+    },
+    {
+      "blob_sha1": "a88ebd1a492b9b5d658bde9c5f2835094536b244",
+      "manifest_match": true,
+      "path": "include/xrpl/protocol/detail/features.macro",
+      "sha256": "c564926fa081d8ef09f65976f66f8e712cecf58ee1c68e0abf58345eea00e772",
+      "size": 10479
+    },
+    {
+      "blob_sha1": "48202928205df69ede2398618420d5585d82b3c4",
+      "manifest_match": true,
+      "path": "include/xrpl/protocol/SystemParameters.h",
+      "sha256": "1ddb7af3e76708103ed5a43320fbeceeaa9b95ed06a436020790a12c55226fcc",
+      "size": 3242
+    },
+    {
+      "blob_sha1": "95da27dc62d7c3fb36c09aaa1f652d7a1bc365e2",
+      "manifest_match": true,
+      "path": "src/xrpld/rpc/handlers/Stop.cpp",
+      "sha256": "626b18e93e421863c2af84252cfc2f2a8ac86359cabdc9d5da92a8321ce7d4da",
+      "size": 1393
+    },
+    {
+      "blob_sha1": "b2c8098ad1395f98af0333c0472d3832338c9c22",
+      "manifest_match": true,
+      "path": "src/xrpld/rpc/handlers/Feature1.cpp",
+      "sha256": "cade4cfd3b540a424fe51b9e6a5b05ff3619d0e17374f9001b602d510be8197a",
+      "size": 3271
+    },
+    {
+      "blob_sha1": "457555cc1c83cb617a6838e0099fc93e1d715b49",
+      "manifest_match": true,
+      "path": "src/xrpld/app/consensus/RCLConsensus.cpp",
+      "sha256": "72716393a820832d7fd6f6084f4ac9534fdc7ccf09c10f5aa8d2f129828a0cee",
+      "size": 37567
+    },
+    {
+      "blob_sha1": "57331a855843f0a528289fb3a96f3251926a3aa5",
+      "manifest_match": true,
+      "path": "src/xrpld/app/misc/NetworkOPs.cpp",
+      "sha256": "00d9166875577d5e620b3954ec107b0ba81b3884f180463fbcff169a2304991d",
+      "size": 158487
+    },
+    {
+      "blob_sha1": "67826c253286c69622334382ac89db711c7a60d2",
+      "manifest_match": true,
+      "path": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "sha256": "eff20a953d6b6fafe7ca44a2999a4c90c5ef62eea82e43baed8ba3e959da5ef1",
+      "size": 70382
+    },
+    {
+      "blob_sha1": "9079934b0434c4a43e3979e0d257b29962d1c132",
+      "manifest_match": true,
+      "path": "src/xrpld/app/tx/detail/Change.cpp",
+      "sha256": "0adcc813ae9cf1d915d77e45b5e2c7e8f780b44a2daea91ef3a06f87706a0150",
+      "size": 25990
+    },
+    {
+      "blob_sha1": "db9937b7fa1cde49a0ebfec5f65ce6b353381d00",
+      "manifest_match": true,
+      "path": "src/xrpld/core/ConfigSections.h",
+      "sha256": "61d6cc68ebdcf084745c34893bdd0e9c86973d709571aa58a10d1af12c359d38",
+      "size": 4258
+    },
+    {
+      "blob_sha1": "e6ca17172f5213cc5e7c51df9a546a587f62e607",
+      "manifest_match": true,
+      "path": "src/xrpld/app/main/Application.cpp",
+      "sha256": "ce51509895eb4f27d42dd0d86fb49df0806301810867c383d4836405da2a7d65",
+      "size": 68679
+    },
+    {
+      "blob_sha1": "2a1cb0cab5cb95a643ff1d0322192868b0aeb55f",
+      "manifest_match": true,
+      "path": "src/libxrpl/ledger/View.cpp",
+      "sha256": "a2457d6e70129bf87e9b4fc27b96ba121302d3954609a9de7c496b22fe415b70",
+      "size": 123511
+    },
+    {
+      "blob_sha1": "dc415e010348b0d1404e374cacb2797113c80cc9",
+      "manifest_match": true,
+      "path": "src/xrpld/app/misc/ValidatorVoteTracker.cpp",
+      "sha256": "a5d5b81928bf992ea3e7530c05a1552184e55989f7d47ec847a7eb3de1626e80",
+      "size": 5752
+    },
+    {
+      "blob_sha1": "a37e8f93d670bca1fec7e9edb96d3180b1496cce",
+      "manifest_match": true,
+      "path": "src/xrpld/app/misc/ValidatorVoteTracker.h",
+      "sha256": "95734e7ae9f1ed411df3f2821c112f625cc4d63a752a46e25f86adea60ff8c5c",
+      "size": 2555
+    },
+    {
+      "blob_sha1": "669d69957da77a68bb5ace92a5e0ff789572be85",
+      "manifest_match": true,
+      "path": "src/xrpld/app/consensus/RCLValidations.cpp",
+      "sha256": "cf96cc049a4050d61926c57af4e5021845ee0e0553ff25daf66354f800ccbd32",
+      "size": 9726
+    },
+    {
+      "blob_sha1": "552f59ff19c171d8e216b2761cc0a4e8f928f1dd",
+      "manifest_match": true,
+      "path": "src/xrpld/app/ledger/Ledger.h",
+      "sha256": "a774ae8608fab05260de0154918f34e65da6cef094f656c58f2fa1202bd89786",
+      "size": 12026
+    },
+    {
+      "blob_sha1": "8784513363f01f874328e9365e59893742a86d58",
+      "manifest_match": true,
+      "path": "src/xrpld/rpc/handlers/LedgerAccept.cpp",
+      "sha256": "4ea6321530ff2dfd9c9e24268ad7677a302ced5afe7707f5b4444906cf582fc7",
+      "size": 1796
+    },
+    {
+      "blob_sha1": "12a09af7c012f97da8a67428acb8e7d3f4c8fc79",
+      "manifest_match": true,
+      "path": "src/xrpld/app/rdb/detail/Wallet.cpp",
+      "sha256": "8cb7e91ff0b9d37ccdc72a0cf3c584e8041cb06a7a73f82b119cfba4157d96c2",
+      "size": 10154
+    },
+    {
+      "blob_sha1": "5cbb3565209dc036c84fc5d9f8d7c158fd724e33",
+      "manifest_match": true,
+      "path": "src/xrpld/app/rdb/Wallet.h",
+      "sha256": "8e51fa879ef1bfedc043d45a196672c7463fe26a18b1ecf3674b915046022c78",
+      "size": 6143
+    },
+    {
+      "blob_sha1": "5844a70eb0fd53f2079d13f6d786bebf80f10362",
+      "manifest_match": true,
+      "path": "include/xrpl/protocol/Feature.h",
+      "sha256": "df70bf427cfe58c41794cc95c87713d9ed70bbf185339ae3e8ebf1f496eb92ea",
+      "size": 11016
+    },
+    {
+      "blob_sha1": "19b33b251ab2aeacee5aede6d8746aba6dea4ee6",
+      "manifest_match": true,
+      "path": "src/xrpld/core/detail/Config.cpp",
+      "sha256": "95c64fef64dd41bd505f7e1536cf03c4dfe733238a201d021109e079ca7cd639",
+      "size": 43477
+    },
+    {
+      "blob_sha1": "24ca068579113cd8f89d019613d8223a252936a4",
+      "manifest_match": true,
+      "path": "src/xrpld/app/main/Main.cpp",
+      "sha256": "deff106f7437d4452d0bc32f8c6b78d4e8acc97bd73a77f58c5a1661fcfa535f",
+      "size": 27781
+    },
+    {
+      "blob_sha1": "d0f4f5d95c6091cceacaad56d1e4522291992945",
+      "manifest_match": true,
+      "path": "src/xrpld/rpc/detail/Handler.cpp",
+      "sha256": "fa498f7b2af8e346b89d21edd6b82298174b4faab1c54fb47d2b95214d8b38fb",
+      "size": 12056
+    },
+    {
+      "blob_sha1": "4eaeb7b6f0e08609e884b4f47320b33014968f11",
+      "manifest_match": true,
+      "path": "src/xrpld/app/ledger/OrderBookDB.cpp",
+      "sha256": "710ef622f2a3057baa93c0ed032fc4c8b75bdfa26965753afa6b050a33100e86",
+      "size": 10571
+    },
+    {
+      "blob_sha1": "cb29663b0d157f05110c17202790ebd5bf5b0667",
+      "manifest_match": true,
+      "path": "docs/AmendmentDevelopment.md",
+      "sha256": "884f49382b7bb51ab5adb7433b7947e828caacb125c884e2e08f4af983fb524e",
+      "size": 4672
+    },
+    {
+      "blob_sha1": "60e6c0001abe7566cc6458e70df5f00f61516699",
+      "manifest_match": true,
+      "path": "BUILD.md",
+      "sha256": "6c9295bed639dccdb7db2e7f5e641b526d454362889944619ab16f44cd319df6",
+      "size": 22484
+    }
+  ],
+  "vendored_mismatches": 0
+}

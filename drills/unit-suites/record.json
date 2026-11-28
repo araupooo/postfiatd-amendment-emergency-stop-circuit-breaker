@@ -1,0 +1,42 @@
+{
+  "binary": "/home/hatch/workspace/postfiatd-pin-0085a1f/build/postfiatd",
+  "binary_sha256": "912ed6e460f67b0a1793a58d85acc996f97dfe64389ee0dcc6302083c5edf727",
+  "command": "unit-suites",
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "steps": [
+    {
+      "data": {
+        "exit_code": 1,
+        "log": "AmendmentTable.log",
+        "log_sha256": "a39c35c3926cd4fa350032caa8715b1b6a0eccd1bd318aacb58ad062725185c6",
+        "tail": [
+          "0> #766 failed: AmendmentTable_test.cpp(1218)",
+          "0> failed: ripple.app.AmendmentTable had 64 failures.",
+          "Longest suite times:",
+          "    3.1s ripple.app.AmendmentTable",
+          "4.1s, 1 suite, 17 cases, 1179 tests total, 64 failures"
+        ]
+      },
+      "name": "suite_AmendmentTable",
+      "t": 6.8
+    },
+    {
+      "data": {
+        "exit_code": 0,
+        "log": "Feature.log",
+        "log_sha256": "2bc1c382b2f8c29d90b209039ed12a37be3bd69a5b39fc344198d606b495ac30",
+        "tail": [
+          "0> ripple.rpc.Feature Obsolete",
+          "0> ripple.rpc.Feature had 0 failures.",
+          "Longest suite times:",
+          "    1.8s ripple.rpc.Feature",
+          "2.1s, 1 suite, 10 cases, 3797 tests total, 0 failures"
+        ]
+      },
+      "name": "suite_Feature",
+      "t": 8.9
+    }
+  ],
+  "subject": "PF_ValidatorVoteTracking",
+  "wall_seconds": 8.9
+}

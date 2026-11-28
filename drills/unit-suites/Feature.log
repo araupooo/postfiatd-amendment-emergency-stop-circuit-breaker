@@ -1,0 +1,14 @@
+0> ripple.rpc.Feature internals
+0> ripple.rpc.Feature featureToName
+0> ripple.rpc.Feature No Params, None Enabled
+0> ripple.rpc.Feature Feature Param
+0> ripple.rpc.Feature Invalid Feature
+0> ripple.rpc.Feature Feature Without Admin
+0> ripple.rpc.Feature No Params, Some Enabled
+0> ripple.rpc.Feature With Majorities
+0> ripple.rpc.Feature Veto
+0> ripple.rpc.Feature Obsolete
+0> ripple.rpc.Feature had 0 failures.
+Longest suite times:
+    1.8s ripple.rpc.Feature
+2.1s, 1 suite, 10 cases, 3797 tests total, 0 failures

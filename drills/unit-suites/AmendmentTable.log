@@ -1,0 +1,85 @@
+0> ripple.app.AmendmentTable Construction
+0> ripple.app.AmendmentTable Name to ID mapping
+0> ripple.app.AmendmentTable Bad Config
+0> ripple.app.AmendmentTable enable and veto
+0> ripple.app.AmendmentTable hasUnsupportedEnabled
+0> ripple.app.AmendmentTable Vote NO on unknown
+0> ripple.app.AmendmentTable Vote NO on vetoed
+0> ripple.app.AmendmentTable voteEnable
+0> ripple.app.AmendmentTable detectMajority
+0> ripple.app.AmendmentTable lostMajority
+0> ripple.app.AmendmentTable Vote NO on unknown
+0> ripple.app.AmendmentTable Vote NO on vetoed
+0> ripple.app.AmendmentTable voteEnable
+0> ripple.app.AmendmentTable detectMajority
+0> #36 failed: AmendmentTable_test.cpp(878)
+0> #39 failed: AmendmentTable_test.cpp(878)
+0> #41 failed: AmendmentTable_test.cpp(884)
+0> #42 failed: AmendmentTable_test.cpp(885)
+0> #43 failed: AmendmentTable_test.cpp(883)
+0> #44 failed: AmendmentTable_test.cpp(884)
+0> #45 failed: AmendmentTable_test.cpp(885)
+0> #46 failed: AmendmentTable_test.cpp(890)
+0> ripple.app.AmendmentTable lostMajority
+0> #13 failed: AmendmentTable_test.cpp(975)
+0> #16 failed: AmendmentTable_test.cpp(975)
+0> ripple.app.AmendmentTable changedUNL
+0> #2 failed: AmendmentTable_test.cpp(1024)
+0> #6 failed: AmendmentTable_test.cpp(1095)
+0> #10 failed: AmendmentTable_test.cpp(1136)
+0> ripple.app.AmendmentTable validatorFlapping
+0> #436 failed: AmendmentTable_test.cpp(1218)
+0> #488 failed: AmendmentTable_test.cpp(1218)
+0> #540 failed: AmendmentTable_test.cpp(1218)
+0> #592 failed: AmendmentTable_test.cpp(1218)
+0> #644 failed: AmendmentTable_test.cpp(1218)
+0> #696 failed: AmendmentTable_test.cpp(1218)
+0> #721 failed: AmendmentTable_test.cpp(1209)
+0> #722 failed: AmendmentTable_test.cpp(1218)
+0> #723 failed: AmendmentTable_test.cpp(1209)
+0> #724 failed: AmendmentTable_test.cpp(1218)
+0> #725 failed: AmendmentTable_test.cpp(1209)
+0> #726 failed: AmendmentTable_test.cpp(1218)
+0> #727 failed: AmendmentTable_test.cpp(1209)
+0> #728 failed: AmendmentTable_test.cpp(1218)
+0> #729 failed: AmendmentTable_test.cpp(1209)
+0> #730 failed: AmendmentTable_test.cpp(1218)
+0> #731 failed: AmendmentTable_test.cpp(1209)
+0> #732 failed: AmendmentTable_test.cpp(1218)
+0> #733 failed: AmendmentTable_test.cpp(1209)
+0> #734 failed: AmendmentTable_test.cpp(1218)
+0> #735 failed: AmendmentTable_test.cpp(1209)
+0> #736 failed: AmendmentTable_test.cpp(1218)
+0> #737 failed: AmendmentTable_test.cpp(1209)
+0> #738 failed: AmendmentTable_test.cpp(1218)
+0> #739 failed: AmendmentTable_test.cpp(1209)
+0> #740 failed: AmendmentTable_test.cpp(1218)
+0> #741 failed: AmendmentTable_test.cpp(1209)
+0> #742 failed: AmendmentTable_test.cpp(1218)
+0> #743 failed: AmendmentTable_test.cpp(1209)
+0> #744 failed: AmendmentTable_test.cpp(1218)
+0> #745 failed: AmendmentTable_test.cpp(1209)
+0> #746 failed: AmendmentTable_test.cpp(1218)
+0> #747 failed: AmendmentTable_test.cpp(1209)
+0> #749 failed: AmendmentTable_test.cpp(1209)
+0> #750 failed: AmendmentTable_test.cpp(1218)
+0> #751 failed: AmendmentTable_test.cpp(1209)
+0> #752 failed: AmendmentTable_test.cpp(1218)
+0> #753 failed: AmendmentTable_test.cpp(1209)
+0> #754 failed: AmendmentTable_test.cpp(1218)
+0> #755 failed: AmendmentTable_test.cpp(1209)
+0> #756 failed: AmendmentTable_test.cpp(1218)
+0> #757 failed: AmendmentTable_test.cpp(1209)
+0> #758 failed: AmendmentTable_test.cpp(1218)
+0> #759 failed: AmendmentTable_test.cpp(1209)
+0> #760 failed: AmendmentTable_test.cpp(1218)
+0> #761 failed: AmendmentTable_test.cpp(1209)
+0> #762 failed: AmendmentTable_test.cpp(1218)
+0> #763 failed: AmendmentTable_test.cpp(1209)
+0> #764 failed: AmendmentTable_test.cpp(1218)
+0> #765 failed: AmendmentTable_test.cpp(1209)
+0> #766 failed: AmendmentTable_test.cpp(1218)
+0> failed: ripple.app.AmendmentTable had 64 failures.
+Longest suite times:
+    3.1s ripple.app.AmendmentTable
+4.1s, 1 suite, 17 cases, 1179 tests total, 64 failures

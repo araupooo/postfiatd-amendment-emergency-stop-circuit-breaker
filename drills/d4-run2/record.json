@@ -1,0 +1,42 @@
+{
+  "binary": "/home/hatch/workspace/postfiatd-pin-0085a1f/build/postfiatd",
+  "binary_sha256": "912ed6e460f67b0a1793a58d85acc996f97dfe64389ee0dcc6302083c5edf727",
+  "command": "d4-run2",
+  "outcome": {
+    "path_a": "executed (d1-run1)",
+    "path_b": "documented procedure + unit suites",
+    "path_c": "design only"
+  },
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "steps": [
+    {
+      "data": {
+        "procedure": "pre-activation veto (D1 run 1)",
+        "status": "executed as d1-run1; see drills/d1-run1/record.json",
+        "verdict": "veto inside the hold window prevents the bad state entirely"
+      },
+      "name": "recovery_path_a",
+      "t": 3.9
+    },
+    {
+      "data": {
+        "procedure": "amendment-blocked node recovery by upgrade",
+        "status": "documented procedure only \u2014 NOT executed live (needs a second build variant without support for the same amendment)",
+        "unit_evidence": "see drills/unit-suites/record.json (AmendmentTable_test, Feature_test)"
+      },
+      "name": "recovery_path_b",
+      "t": 3.9
+    },
+    {
+      "data": {
+        "procedure": "superseding amendment",
+        "status": "design only \u2014 no in-tree amendment pair demonstrates a supersede; modelled in outputs/amendment_scenarios.json scenario S4",
+        "verdict": "a superseding amendment goes through the full 67%/hold path; the old amendment stays enabled"
+      },
+      "name": "recovery_path_c",
+      "t": 3.9
+    }
+  ],
+  "subject": "PF_ValidatorVoteTracking",
+  "wall_seconds": 3.9
+}
